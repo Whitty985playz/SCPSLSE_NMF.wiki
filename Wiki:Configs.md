@@ -1,8 +1,4 @@
-## What does the script do?
-The No More Foundation protocol spawns an Overpowered Tutorial Insurgency with one task. To end the round.
-If the mission fails, all of the facility warheads will automatically detonate themselves, killing everybody inside and outside the facility.
-
-## Configs
+# Configs
 Audio configs can be found on lines 3-20 in the MAIN SCRIPT.
 
 Default Audio Config:
