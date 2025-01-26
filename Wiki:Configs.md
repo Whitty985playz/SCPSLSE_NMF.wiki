@@ -1,7 +1,7 @@
 # Configs
-Audio configs can be found on lines 3-20 in the MAIN SCRIPT.
+### Default Audio Config:
 
-Default Audio Config:
+Audio configs can be found on lines 3-20 in the MAIN SCRIPT.
 ```# AUDIO PLUGIN IS REQUIRED FOR THIS TO WORK, DOWNLOAD THE PLUGIN AND DEPENDENCIES HERE: https://github.com/Edren-Baton-Team/AudioPlayer/releases/
 COMMAND /audio add 1
 
@@ -21,18 +21,17 @@ COMMAND /audio volume 1 25
 # WARNING: File must actually start at 11 seconds in. Concider adding a build up or something that matches the audio you want for a seemless transition.
 COMMAND /audio play 1 .config/EXILED/Plugins/audio/AUDIO.ogg
 ```
+### Default Teleport Config:
 
 Teleport Configs can be found on lines 35-37 in the MAIN SCRIPT.
-
-Default Teleport Config:
 ```# CHANGE THE COORDENATES ACCORDING TO WHERE YOU WANT THE TUTORIALS TO SPAWN ON SURFACE ZONE
 TPX {TUTORIAL} -40.89 992 -36
 WAIT MIL 1
 ```
 
-The item + Effect configs can be found on lines 39-61 on the MAIN SCRIPT.
+### Default IE Config:
 
-Default IE Config:
+The item + Effect configs can be found on lines 39-61 on the MAIN SCRIPT.
 ```# CHANGE THE ITEMS ACCORDING TO HOW OVER POWERED YOU WANT THEM TO BE.
 # REMEMBER: YOU WANT THE TUTORIALS TO BE OVERPOWERED AS THIS IS ONLY TO BE USED IF THE ROUND HAS BEEN OCCURING TOO LONG WITH OUT A DEAD MAN'S SWITCH.
 ITEM ADD {TUTORIAL} KeycardO5
