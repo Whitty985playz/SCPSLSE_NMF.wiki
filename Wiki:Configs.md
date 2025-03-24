@@ -2,12 +2,14 @@
 ### Default Audio Config:
 
 Audio configs can be found on lines 3-20 in the MAIN SCRIPT.
-```# AUDIO PLUGIN IS REQUIRED FOR THIS TO WORK, DOWNLOAD THE PLUGIN AND DEPENDENCIES HERE: https://github.com/Edren-Baton-Team/AudioPlayer/releases/
+```yml
+# AUDIO PLUGIN IS REQUIRED FOR THIS TO WORK, DOWNLOAD THE PLUGIN AND DEPENDENCIES HERE: https://github.com/Edren-Baton-Team/AudioPlayer/releases/
 COMMAND /audio add 1
 
-# ONLY CHANGE THE SECOND NUMBER TO CHANGE THE OUTPUT VOLUME
+# ONLY CHANGE THE SECOND NUMBER TO CHANGE THE OUTPUT VOLUME. IT IS RECOMMENDED THAT YOU KEEP THIS SOUND THE SAME.
 COMMAND /audio volume 1 15
 COMMAND /audio play 1 .config/EXILED/Plugins/audio/Train_Enter.ogg
+
 
 WAIT SEC 13
 
@@ -18,14 +20,16 @@ WAIT SEC 1
 WAIT MIL 5
 COMMAND /audio volume 1 25
 # ONLY CHANGE "AUDIO.ogg" TO THE SONG FILE YOU WANT TO BE PLAYED.
-# WARNING: File must actually start at 11 seconds in. Concider adding a build up or something that matches the audio you want for a seemless transition.
+# WARNING: File must actually start at 27 seconds in. Consider adding a build up or something that matches the audio you want for a seamless transition.
 COMMAND /audio play 1 .config/EXILED/Plugins/audio/AUDIO.ogg
 ```
 ### Default Teleport Config:
 
 Teleport Configs can be found on lines 35-37 in the MAIN SCRIPT.
-```# CHANGE THE COORDENATES ACCORDING TO WHERE YOU WANT THE TUTORIALS TO SPAWN ON SURFACE ZONE
-TPX {TUTORIAL} -40.89 992 -36
+```yml
+# CHANGE THE COORDENATES ACCORDING TO WHERE YOU WANT THE TUTORIALS TO SPAWN ON SURFACE ZONE
+TPDOOR {TUTORIAL} EscapeFinal
+COMMAND /OPEN EscapeFinal
 WAIT MIL 1
 ```
 
