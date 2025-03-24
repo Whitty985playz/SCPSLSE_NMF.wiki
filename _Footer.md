@@ -1,1 +1,1 @@
-https://discord.gg/G9KhKcHKGz
+### Scripted Events: https://discord.gg/G9KhKcHKGz
