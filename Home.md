@@ -5,7 +5,7 @@ Here you can find all the information you need or may want to know about the scr
 
 ## What does the script do?
 The No More Foundation protocol spawns an Overpowered Tutorial Insurgency with one task. To end the round.
-If the mission fails, all of the facility warheads will automatically detonate themselves, killing everybody inside and outside the facility.
+If the mission fails, all of the facility warheads will automatically detonate themselves, killing everybody inside the facility.
 
 ### Pages:
 
